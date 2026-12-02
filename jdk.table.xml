@@ -298,6 +298,32 @@
       </additional>
     </jdk>
     <jdk version="2">
+      <name value="Python 3.15 (2026)" />
+      <type value="Python SDK" />
+      <version value="Python 3.15.2" />
+      <homePath value="$USER_HOME$/Telia Cloud/Kod/adventofcode/2026/.venv/Scripts/python.exe" />
+      <roots>
+        <classPath>
+          <root type="composite">
+            <root url="file://$USER_HOME$/AppData/Local/Python/pythoncore-3.15-64/DLLs" type="simple" />
+            <root url="file://$USER_HOME$/AppData/Local/Python/pythoncore-3.15-64/Lib" type="simple" />
+            <root url="file://$USER_HOME$/AppData/Local/Python/pythoncore-3.15-64" type="simple" />
+            <root url="file://$USER_HOME$/Telia Cloud/Kod/adventofcode/2026/.venv" type="simple" />
+            <root url="file://$USER_HOME$/Telia Cloud/Kod/adventofcode/2026/.venv/Lib/site-packages" type="simple" />
+            <root url="file://$USER_HOME$/AppData/Local/JetBrains/PyCharm2026.1/python_stubs/-1035403946" type="simple" />
+            <root url="file://$APPLICATION_HOME_DIR$/plugins/python-ce/helpers/typeshed/stdlib" type="simple" />
+          </root>
+        </classPath>
+        <sourcePath>
+          <root type="composite" />
+        </sourcePath>
+      </roots>
+      <additional ASSOCIATED_PROJECT_PATH="$USER_HOME$/Telia Cloud/Kod/adventofcode/2026" SDK_UUID="9d253847-7bf5-4c33-8b0a-ef21e66bc182">
+        <setting name="FLAVOR_ID" value="VirtualEnvSdkFlavor" />
+        <setting name="FLAVOR_DATA" value="{}" />
+      </additional>
+    </jdk>
+    <jdk version="2">
       <name value="Python 3.14 (.venv)" />
       <type value="Python SDK" />
       <version value="Python 3.14.3" />
