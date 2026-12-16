@@ -46,12 +46,6 @@
           "anchor": "BOTTOM"
         },
         {
-          "id": "Python Packages",
-          "order": 5,
-          "anchor": "BOTTOM",
-          "weight": 0.1
-        },
-        {
           "id": "Python Console",
           "order": 6,
           "anchor": "BOTTOM",
@@ -87,6 +81,12 @@
           "order": 4,
           "anchor": "RIGHT",
           "weight": 0.25
+        },
+        {
+          "id": "Python Packages",
+          "order": 5,
+          "anchor": "RIGHT",
+          "weight": 0.1
         },
         {
           "id": "Plots",

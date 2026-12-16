@@ -2,6 +2,7 @@
   <action id="$LRU">
     <keyboard-shortcut first-keystroke="shift ctrl alt o" />
   </action>
+  <action id="ActivateBookmarksToolWindow" />
   <action id="ActivatePythonConsoleToolWindow">
     <keyboard-shortcut first-keystroke="alt 8" />
   </action>
@@ -44,5 +45,6 @@
     <keyboard-shortcut first-keystroke="ctrl back_quote" />
     <keyboard-shortcut first-keystroke="ctrl #10000a7" />
   </action>
+  <action id="RunAnything" />
   <action id="ToggleBookmark7" />
 </keymap>

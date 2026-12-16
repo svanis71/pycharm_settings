@@ -1,0 +1,17 @@
+<application>
+  <component name="AgentSessionProviderSettings"><![CDATA[{
+  "agentEnablementOverridesBySource": {
+    "managed:github-copilot": true,
+    "discovered:github-copilot": false,
+    "custom:github-copilot": false
+  },
+  "agentLaunchPreferences": {
+    "github-copilot": {
+      "interactionSurfaceId": "native"
+    }
+  },
+  "lastEnabledEntryKindByAgentId": {
+    "github-copilot": "MANAGED"
+  }
+}]]></component>
+</application>

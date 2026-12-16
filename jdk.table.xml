@@ -65,7 +65,7 @@
           <root type="composite" />
         </sourcePath>
       </roots>
-      <additional ASSOCIATED_PROJECT_PATH="$USER_HOME$/Kod/fam-svanstrom.se" SDK_UUID="73f3e235-c6e3-4101-a9a4-819c30fdf33b">
+      <additional ASSOCIATED_PROJECT_PATH="$USER_HOME$/Kod/fam-svanstrom.se" WORKING_DIRECTORY="C:\Users\svani\Kod\fam-svanstrom.se" SDK_UUID="73f3e235-c6e3-4101-a9a4-819c30fdf33b">
         <setting name="FLAVOR_ID" value="VirtualEnvSdkFlavor" />
         <setting name="FLAVOR_DATA" value="{}" />
       </additional>
@@ -266,7 +266,7 @@
           <root type="composite" />
         </sourcePath>
       </roots>
-      <additional ASSOCIATED_PROJECT_PATH="$USER_HOME$/Telia Cloud/Kod/DeviceTimer" SDK_UUID="4e5f5042-9b37-47b6-bde2-321d441d1796">
+      <additional ASSOCIATED_PROJECT_PATH="$USER_HOME$/Telia Cloud/Kod/DeviceTimer" WORKING_DIRECTORY="C:\Users\svani\Telia Cloud\Kod\DeviceTimer" SDK_UUID="4e5f5042-9b37-47b6-bde2-321d441d1796">
         <setting name="FLAVOR_ID" value="VirtualEnvSdkFlavor" />
         <setting name="FLAVOR_DATA" value="{}" />
       </additional>
@@ -292,7 +292,7 @@
           <root type="composite" />
         </sourcePath>
       </roots>
-      <additional ASSOCIATED_PROJECT_PATH="$USER_HOME$/Telia Cloud/Kod/adventofcode" SDK_UUID="f26d27c2-a82c-48d2-858e-41388dfd4c47">
+      <additional ASSOCIATED_PROJECT_PATH="$USER_HOME$/Telia Cloud/Kod/adventofcode" WORKING_DIRECTORY="C:\Users\svani\Telia Cloud\Kod\adventofcode" SDK_UUID="f26d27c2-a82c-48d2-858e-41388dfd4c47">
         <setting name="FLAVOR_ID" value="VirtualEnvSdkFlavor" />
         <setting name="FLAVOR_DATA" value="{}" />
       </additional>
@@ -318,7 +318,7 @@
           <root type="composite" />
         </sourcePath>
       </roots>
-      <additional ASSOCIATED_PROJECT_PATH="$USER_HOME$/Telia Cloud/Kod/adventofcode/2026" SDK_UUID="9d253847-7bf5-4c33-8b0a-ef21e66bc182">
+      <additional ASSOCIATED_PROJECT_PATH="$USER_HOME$/Telia Cloud/Kod/adventofcode/2026" WORKING_DIRECTORY="C:\Users\svani\Telia Cloud\Kod\adventofcode\2026" SDK_UUID="9d253847-7bf5-4c33-8b0a-ef21e66bc182">
         <setting name="FLAVOR_ID" value="VirtualEnvSdkFlavor" />
         <setting name="FLAVOR_DATA" value="{}" />
       </additional>
@@ -346,7 +346,7 @@
           <root type="composite" />
         </sourcePath>
       </roots>
-      <additional ASSOCIATED_PROJECT_PATH="$USER_HOME$/Kod/fam-svanstrom.se" SDK_UUID="c0145e96-b361-4aab-b71e-ca0f7199ca2b">
+      <additional ASSOCIATED_PROJECT_PATH="$USER_HOME$/Kod/fam-svanstrom.se" WORKING_DIRECTORY="C:\Users\svani\Kod\fam-svanstrom.se" SDK_UUID="c0145e96-b361-4aab-b71e-ca0f7199ca2b">
         <setting name="FLAVOR_ID" value="VirtualEnvSdkFlavor" />
         <setting name="FLAVOR_DATA" value="{}" />
       </additional>
