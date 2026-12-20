@@ -8,11 +8,12 @@
       <roots>
         <classPath>
           <root type="composite">
+            <root url="file://$APPLICATION_HOME_DIR$/plugins/python-ce/helpers/py3only" type="simple" />
             <root url="file://$USER_HOME$/AppData/Local/Programs/Python/Python311/DLLs" type="simple" />
             <root url="file://$USER_HOME$/AppData/Local/Programs/Python/Python311/Lib" type="simple" />
             <root url="file://$USER_HOME$/AppData/Local/Programs/Python/Python311" type="simple" />
             <root url="file://$USER_HOME$/AppData/Local/Programs/Python/Python311/Lib/site-packages" type="simple" />
-            <root url="file://$USER_HOME$/AppData/Local/JetBrains/PyCharm2026.1/python_stubs/-2060310680" type="simple" />
+            <root url="file://$USER_HOME$/AppData/Local/JetBrains/PyCharm2026.3/python_stubs/-2060310680" type="simple" />
             <root url="file://$APPLICATION_HOME_DIR$/plugins/python-ce/helpers/typeshed/stdlib" type="simple" />
             <root url="file://$APPLICATION_HOME_DIR$/plugins/python-ce/helpers/typeshed/stubs/six" type="simple" />
             <root url="file://$APPLICATION_HOME_DIR$/plugins/python-ce/helpers/typeshed/stubs/cffi" type="simple" />
@@ -30,7 +31,7 @@
           <root type="composite" />
         </sourcePath>
       </roots>
-      <additional SDK_UUID="2fd1681c-7ef2-4ec2-a382-2e891fe24207">
+      <additional WORKING_DIRECTORY="C:\Users\svani\Telia Cloud\Kod\codewars\codewars.python" SDK_UUID="2fd1681c-7ef2-4ec2-a382-2e891fe24207">
         <setting name="FLAVOR_ID" value="WinPythonSdkFlavor" />
         <setting name="FLAVOR_DATA" value="{}" />
       </additional>
