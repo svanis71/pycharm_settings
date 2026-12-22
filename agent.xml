@@ -1,7 +1,9 @@
 <application>
-  <component name="AgentCommitMessageAgent"><![CDATA[{}]]></component>
+  <component name="AgentCommitMessageAgent">{}</component>
   <component name="AgentGeneral"><![CDATA[{}]]></component>
-  <component name="AgentSessionPresetState"><![CDATA[{}]]></component>
+  <component name="AgentSessionPresetState"><![CDATA[{
+  "schemaVersion": 1
+}]]></component>
   <component name="AgentSessionProviderSettings"><![CDATA[{
   "agentEnablementOverridesBySource": {
     "managed:github-copilot": true,
@@ -17,4 +19,5 @@
     "github-copilot": "MANAGED"
   }
 }]]></component>
+  <component name="AirCopilotSettings"><![CDATA[{}]]></component>
 </application>
